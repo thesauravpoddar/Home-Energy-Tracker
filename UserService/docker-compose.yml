@@ -1,0 +1,18 @@
+services:
+  mysql:
+    image: mysql:8.3.0
+    container_name: microservices_mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: homeEnergyTracker
+      MYSQL_USER: saurav
+      MYSQL_PASSWORD: saurav
+    ports:
+      - "3305:3306"
+    volumes:
+      - ./docker/mysql/init.sql:/docker-entrypoint-initdb.d/init.sql
+      - mysql_data:/var/lib/mysql
+
+volumes:
+  mysql_data:
