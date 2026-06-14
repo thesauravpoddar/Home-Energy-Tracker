@@ -1,6 +1,6 @@
 spring:
   datasource:
-    url: jdbc:mysql://localhost:3305/homeEnergyTracker
+    url: jdbc:mysql://localhost:3304/homeEnergyTracking
     username: saurav
     password: saurav
     driver-class-name: com.mysql.cj.jdbc.Driver
