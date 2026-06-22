@@ -2,6 +2,7 @@ package com.mcsp.deviceservice.Services;
 
 import com.mcsp.deviceservice.Dto.DeviceDto;
 import com.mcsp.deviceservice.Entity.Device;
+import com.mcsp.deviceservice.Exception.DeviceNotFoundException;
 import com.mcsp.deviceservice.Repos.DeviceRepo;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
@@ -13,7 +14,8 @@ public class DeviceServiceImpl implements DeviceService {
     private final DeviceRepo deviceRepo;
     @Override
     public DeviceDto getDeviceById(Long id) {
-        var device = deviceRepo.findById(id).orElseThrow(() -> new RuntimeException("Device not found"));
+        var device = deviceRepo.findById(id)
+                 .orElseThrow(() -> new DeviceNotFoundException("Device not found"));
         return new DeviceDto(
                 device.getId(),
                 device.getName(),
@@ -49,7 +51,7 @@ public class DeviceServiceImpl implements DeviceService {
     public DeviceDto updateDevice(Long id, DeviceDto deviceDto) {
         Device deviceExists = deviceRepo.findById(id)
                 .orElseThrow(() ->
-                   new IllegalArgumentException("device with this id does not exist")
+                   new DeviceNotFoundException("device with this id does not exist")
                 );
 
         deviceExists.setName(deviceDto.name());

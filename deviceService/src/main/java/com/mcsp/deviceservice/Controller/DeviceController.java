@@ -32,4 +32,7 @@ public class DeviceController {
         DeviceDto updatedDevice = deviceService.updateDevice(id, deviceDto);
         return ResponseEntity.ok(updatedDevice);
     }
+
+
+
 }
