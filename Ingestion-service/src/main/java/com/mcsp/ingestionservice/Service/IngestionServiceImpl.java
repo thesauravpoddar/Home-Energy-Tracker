@@ -1,7 +1,7 @@
 package com.mcsp.ingestionservice.Service;
 
 import com.mcsp.ingestionservice.Dto.EnergyUsageDto;
-import com.mcsp.kafka.EnergyUsageEvent;
+import com.mcsp.kafka.event.EnergyUsageEvent;
 import lombok.RequiredArgsConstructor;
 import org.springframework.kafka.core.KafkaTemplate;
 import org.springframework.stereotype.Service;
@@ -19,7 +19,7 @@ public class IngestionServiceImpl implements IngestionService{
                 .timestamp(dto.timestamp())
                 .build();
 
-        kafkaTemplate.send("energy-usage-topic", event);
+        kafkaTemplate.send("energy-usage", event);
 
     }
 }

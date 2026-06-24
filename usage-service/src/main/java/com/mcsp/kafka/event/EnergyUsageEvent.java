@@ -1,4 +1,4 @@
-package com.mcsp.kafka;
+package com.mcsp.kafka.event;
 
 import com.fasterxml.jackson.annotation.JsonFormat;
 import lombok.Builder;

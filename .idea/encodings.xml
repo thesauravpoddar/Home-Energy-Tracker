@@ -4,5 +4,6 @@
     <file url="file://$PROJECT_DIR$/Ingestion-service/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/UserService/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/deviceService/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/usage-service/src/main/java" charset="UTF-8" />
   </component>
 </project>

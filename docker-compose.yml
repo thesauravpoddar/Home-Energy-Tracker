@@ -84,7 +84,7 @@ services:
       KAFKA_NUM_PARTITIONS: 1
 
     volumes:
-      - ./docker/kafka_data:/var/lib/kafka/data
+      - ./docker/kafka_dataa:/var/lib/kafka/data
 
   kafka-ui:
     container_name: kafka-ui
@@ -113,7 +113,7 @@ services:
       - DOCKER_INFLUXDB_INIT_RETENTION=1w
       - DOCKER_INFLUXDB_INIT_ADMIN_TOKEN=my-token
     volumes:
-      - ./influxdb_data:/var/lib/influxdb2
+      - ./influxdb_dataa:/var/lib/influxdb2
 
   mailpit:
       image: axllent/mailpit:latest
@@ -124,5 +124,5 @@ services:
 
 volumes:
   mysql_data:
-  kafka-data:
+  kafka-dataa:
 
