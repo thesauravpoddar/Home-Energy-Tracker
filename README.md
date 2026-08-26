@@ -229,5 +229,3 @@ Use Grafana for dashboards and Prometheus for ad-hoc queries and alerting rules 
 - **Centralized config** — Spring Cloud Config or external secret stores for non-dev environments  
 
 ---
-
-*Home Energy Tracker — a portfolio-grade Spring microservices example for learning production-style patterns without oversimplifying the moving parts.*
